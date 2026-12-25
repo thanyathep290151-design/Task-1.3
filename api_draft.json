@@ -1,0 +1,79 @@
+{
+    "post_students": {
+      "method": "POST",
+      "endpoint": "/api/students",
+      "request_body": {
+      "username": "somchai01",
+      "password": "Test@1234",
+      "prefix": "นาย",
+      "fullname": "นายสมชาย ใจดี",
+      "citizen_id": "0000000000000",
+      "birthdate": "2007-05-14",
+      "gender": "male",
+      "major": "it",
+      "level": "ปวส.1",
+      "interest": [
+        "Web Development",
+        "Database"
+      ],
+      "phone": "080-000-0000",
+      "email": "somchai@example.com",
+      "address": "99/1 ต.ตลาด อ.เมือง จ.สุราษฎร์ธานี 84000"
+    },
+    "response_201_created": {
+      "status": "success",
+      "message": "ลงทะเบียนสำเร็จ",
+      "data": {
+        "id": 1,
+        "username": "somchai01",
+        "prefix": "นาย",
+        "fullname": "นายสมชาย ใจดี",
+        "birthdate": "2007-05-14",
+        "gender": "male",
+        "major": "it",
+        "level": "ปวส.1",
+        "interest": [
+          "Web Development",
+          "Database"
+        ],
+        "phone": "080-000-0000",
+        "email": "somchai@example.com",
+        "address": "99/1 ต.ตลาด อ.เมือง จ.สุราษฎร์ธานี 84000"
+      }
+    },
+    "response_400_bad_request": {
+      "status": "error",
+      "message": "กรุณากรอกข้อมูลให้ครบ",
+      "data": null
+    }
+  },
+  "patch_students": {
+    "method": "PATCH",
+    "endpoint": "/api/students/:id",
+    "request_body": {
+      "email": "somchai.new@example.com",
+      "address": "12/3 ต.มะขามเตี้ย อ.เมือง จ.สุราษฎร์ธานี 84000"
+    },
+    "response_200_ok": {
+      "status": "success",
+      "message": "แก้ไขข้อมูลสำเร็จ",
+      "data": {
+        "id": 1,
+        "username": "somchai01",
+        "prefix": "นาย",
+        "fullname": "นายสมชาย ใจดี",
+        "birthdate": "2007-05-14",
+        "gender": "male",
+        "major": "it",
+        "level": "ปวส.1",
+        "interest": [
+          "Web Development",
+          "Database"
+        ],
+        "phone": "080-000-0000",
+        "email": "somchai.new@example.com",
+        "address": "12/3 ต.มะขามเตี้ย อ.เมือง จ.สุราษฎร์ธานี 84000"
+      }
+    }
+  }
+}
